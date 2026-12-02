@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ستايل هاوس | ملابس رجالي وحريمي</title>
+<meta name="description" content="متجر ملابس: قمصان، بناطيل، جواكيت، أحذية وإكسسوارات. اطلب على واتساب.">
+<meta name="theme-color" content="#16130f">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@500;600;700&family=Readex+Pro:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="splash" id="splash"><div class="sp-in"><span class="sp-mark">S</span><b class="sp-n" id="spn">ستايل هاوس</b><i class="sp-bar"><u></u></i></div></div>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="الرئيسية"><span class="mark">S</span><span class="lname" id="brand">ستايل هاوس</span></a>
+    <nav class="links">
+      <a href="#shop" data-i="shop">المتجر</a><a href="#cats" data-i="cats">الأقسام</a><a href="#contact" data-i="contact">تواصل معنا</a>
+    </nav>
+    <div class="acts">
+      <button class="chip-btn" id="lang" aria-label="Language">EN</button>
+      <button class="cart-btn" id="openCart" aria-label="السلة"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.4 11.2a1 1 0 0 0 1 .8h8.8a1 1 0 0 0 1-.8L20 8H6.2"/><circle cx="9.5" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg><b id="cartN" hidden>0</b></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-t">
+      <span class="eyebrow" data-i="season">مجموعة الموسم الجديد</span>
+      <h1 data-i="heroH">لبس أنيق بسعر يرضيك</h1>
+      <p data-i="heroP">قمصان، بناطيل، جواكيت وأحذية بخامات مريحة وتفصيل مظبوط. اختار المقاس واللون واطلب على واتساب في دقيقة.</p>
+      <div class="hero-b"><a class="btn dark" href="#shop" data-i="shopNow">تسوّق دلوقتي</a><a class="btn line" href="#cats" data-i="browse">تصفح الأقسام</a></div>
+      <div class="marq" aria-hidden="true"><div class="marq-t" id="marq"></div></div>
+    </div>
+    <div class="hero-v" id="heroArt" aria-hidden="true"></div>
+  </div>
+</section>
+
+<section class="wrap" id="cats">
+  <div class="sec-h"><h2 data-i="catsH">تسوّق حسب القسم</h2></div>
+  <div class="cat-grid" id="catGrid"></div>
+</section>
+
+<section class="wrap" id="shop">
+  <div class="sec-h"><h2 data-i="allH">كل المنتجات</h2><span class="count" id="count"></span></div>
+  <div class="tools">
+    <div class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><input id="q" type="search" placeholder="ابحث عن منتج" data-ph="search" autocomplete="off"></div>
+    <button class="chip-btn filt" id="openFilter"><svg viewBox="0 0 24 24"><path d="M4 6h16M7 12h10M10 18h4"/></svg><span data-i="filter">تصفية</span><b id="fN" hidden>0</b></button>
+  </div>
+  <div class="chips" id="chips"></div>
+  <div class="grid" id="grid"></div>
+  <p class="empty" id="empty" hidden data-i="empty">مفيش منتجات بالشكل ده. جرّب تغيّر التصفية.</p>
+</section>
+
+<section class="band">
+  <div class="wrap band-in">
+    <div><h3 data-i="b1h">خامات مختارة</h3><p data-i="b1p">قطن وكتان وجينز بجودة بتعيش.</p></div>
+    <div><h3 data-i="b2h">مقاسات متنوعة</h3><p data-i="b2p">من S لحد XXL، وأحذية من 38 لحد 45.</p></div>
+    <div><h3 data-i="b3h">طلب سهل</h3><p data-i="b3p">من غير حساب ولا تسجيل. بتبعت الطلب على واتساب.</p></div>
+  </div>
+</section>
+
+<section class="wrap" id="contact">
+  <div class="sec-h"><h2 data-i="contactH">تواصل معنا</h2></div>
+  <div class="branches" id="branches"></div>
+  <div class="cta"><div><b data-i="ctaH">عايز تسأل عن مقاس أو لون؟</b><span data-i="ctaP">كلمنا على واتساب ونرد عليك بسرعة.</span></div><a class="btn wa" id="waLink" target="_blank" rel="noopener" data-i="wa">كلمنا على واتساب</a></div>
+</section>
+</main>
+
+<footer><div class="wrap foot"><span id="fbrand">ستايل هاوس</span><small data-i="demo">نموذج تجريبي: الأسماء والأسعار والصور أمثلة لعرض الفكرة فقط.</small></div></footer>
+
+<!-- product modal -->
+<div class="ov" id="pov" hidden></div>
+<section class="modal" id="pm" role="dialog" aria-modal="true" hidden>
+  <button class="x" id="pmx" aria-label="إغلاق">×</button>
+  <div class="pm-art" id="pmArt"></div>
+  <div class="pm-b">
+    <div class="pm-top"><h3 id="pmName"></h3><div class="pm-price" id="pmPrice"></div></div>
+    <p class="pm-desc" id="pmDesc"></p>
+    <div class="lbl"><span data-i="color">اللون</span>: <b id="pmColorN"></b></div><div class="sw" id="pmColors"></div>
+    <div class="lbl"><span data-i="size">المقاس</span> <small id="pmSizeErr" hidden data-i="pick">اختار المقاس</small></div><div class="sizes" id="pmSizes"></div><div id="pmGuide"></div>
+    <div class="qty-row"><div class="qty"><button id="qm" aria-label="-">−</button><b id="qv">1</b><button id="qp" aria-label="+">+</button></div><button class="btn dark grow" id="addBtn" data-i="add">أضف للسلة</button></div>
+  </div>
+</section>
+
+<!-- filter sheet -->
+<div class="ov" id="fov" hidden></div>
+<section class="sheet" id="fs" hidden>
+  <div class="sheet-h"><b data-i="filter">تصفية</b><button class="x2" id="fx" aria-label="إغلاق">×</button></div>
+  <div class="sheet-b">
+    <div class="lbl" data-i="sort">الترتيب</div>
+    <select id="sort"><option value="new" data-i="sNew">الأحدث</option><option value="lo" data-i="sLo">السعر: الأقل</option><option value="hi" data-i="sHi">السعر: الأعلى</option></select>
+    <div class="lbl" data-i="size">المقاس</div><div class="sizes" id="fSizes"></div>
+    <div class="lbl" data-i="color">اللون</div><div class="sw" id="fColors"></div>
+    <div class="lbl"><span data-i="maxp">أعلى سعر</span>: <b id="pv"></b></div><input type="range" id="price" min="100" max="2500" step="50">
+  </div>
+  <div class="sheet-f"><button class="btn line" id="reset" data-i="reset">مسح</button><button class="btn dark grow" id="apply" data-i="show">عرض النتايج</button></div>
+</section>
+
+<!-- cart -->
+<div class="ov" id="cov" hidden></div>
+<aside class="drawer" id="cd" hidden>
+  <div class="sheet-h"><b data-i="cart">سلتك</b><button class="x2" id="cx" aria-label="إغلاق">×</button></div>
+  <div class="cart-list" id="cartList"></div>
+  <div class="cart-f" id="cartF">
+    <div class="tot"><span data-i="total">الإجمالي</span><b id="cTot"></b></div>
+    <button class="btn wa full" id="send" data-i="send">متابعة لإتمام الطلب</button>
+    <small class="hint" data-i="note">هتدخل بياناتك وطريقة الدفع في الخطوة الجاية.</small>
+  </div>
+</aside>
+<section class="ck" id="ck" hidden></section>
+<div class="toast" id="toast" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
